@@ -58,7 +58,3 @@ más seguro porque verifica los tipos de datos.
 - DAO: tiene los métodos para leer, guardar, editar y borrar
 - Database: la clase que une todo y crea la base de datos
 
-## Autor
-
-Nombre: Tu nombre
-Materia: Desarrollo de Aplicaciones Móviles
